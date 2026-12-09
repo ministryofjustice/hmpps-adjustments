@@ -40,8 +40,8 @@
   "dependencies": {
     "@microsoft/applicationinsights-clickanalytics-js": "^3.4.6",
     "@microsoft/applicationinsights-web": "^3.4.6",
-    "@ministryofjustice/frontend": "12.0.1",
-    "@ministryofjustice/hmpps-audit-client": "^2.2.0",
+    "@ministryofjustice/frontend": "12.0.2",
+    "@ministryofjustice/hmpps-audit-client": "^2.3.0",
     "@ministryofjustice/hmpps-auth-clients": "3.1.0",
     "@ministryofjustice/hmpps-court-cases-release-dates-design": "^5.5.0",
     "agentkeepalive": "^4.6.0",
@@ -98,7 +98,7 @@
     "@types/passport-oauth2": "^1.8.0",
     "@types/superagent": "^8.1.11",
     "@types/supertest": "^7.2.1",
-    "audit-ci": "^7.1.0",
+    "audit-ci": "^7.1.1",
     "autoprefixer": "^10.7.1",
     "aws-sdk-client-mock": "^4.1.0",
     "concurrently": "^10.1.0",
@@ -131,7 +131,7 @@
     "@opentelemetry/core": "3.1.2",
     "form-data": "4.0.6",
     "js-yaml": "5.5.0",
-    "undici": "8.14.0",
+    "undici": "8.14.1",
     "proxy-addr": "2.0.8",
     "moment": "2.31.0"
   }
