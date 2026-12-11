@@ -111,12 +111,12 @@
     "esbuild-plugin-copy": "^2.1.1",
     "esbuild-plugin-manifest": "^1.0.5",
     "esbuild-sass-plugin": "^3.7.0",
-    "glob": "^15.0.0",
+    "glob": "^15.0.2",
     "jest": "^30.5.2",
     "jest-html-reporter": "^4.4.3",
     "jest-junit": "^17.0.0",
     "jsonwebtoken": "^9.0.3",
-    "lint-staged": "^17.6.3",
+    "lint-staged": "^17.7.0",
     "nock": "^14.0.17",
     "nodemon": "^3.1.14",
     "postcss-preset-env": "^11.6.3",
@@ -130,7 +130,7 @@
   "overrides": {
     "@opentelemetry/core": "3.1.2",
     "form-data": "4.0.6",
-    "js-yaml": "5.5.0",
+    "js-yaml": "5.5.1",
     "undici": "8.14.1",
     "proxy-addr": "2.0.8",
     "moment": "2.31.0"
