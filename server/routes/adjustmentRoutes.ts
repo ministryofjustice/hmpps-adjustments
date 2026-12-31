@@ -349,7 +349,7 @@ export default class AdjustmentRoutes {
       return res.redirect(`/${nomsId}/review-deductions`)
     }
 
-    const recallRoles = ['RECALL_MAINTAINER', 'COURT_CASES']
+    const recallRoles = ['COURT_CASES']
     if (
       roles.every((role: string) => !recallRoles.includes(role)) &&
       adjustment.adjustmentType === 'UNLAWFULLY_AT_LARGE'
